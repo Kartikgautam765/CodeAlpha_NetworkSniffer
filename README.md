@@ -6,7 +6,7 @@ A Python network sniffer built with Scapy. It shows source and destination IPs, 
     pip install -r requirements.txt
 
 Windows: also install Npcap (https://npcap.com) and run the terminal as Administrator.
-Linux: run with sudo.
+Linux and macOS: run with sudo.
 
 ## Usage
     python sniffer.py -c 20              # capture 20 packets
